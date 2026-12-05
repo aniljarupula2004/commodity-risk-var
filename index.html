@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Commodity Risk Analytics | Anil Jarupula</title>
+  <meta name="description" content="A quantitative analysis of commodity price risk using Value at Risk, Expected Shortfall and backtesting.">
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #202b3c;
+      background: #f5f7fa;
+      line-height: 1.65;
+    }
+
+    header {
+      background: #172b4d;
+      color: white;
+      padding: 18px 7%;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    nav a, .button {
+      color: white;
+      text-decoration: none;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: auto;
+      padding: 48px 24px;
+    }
+
+    .eyebrow {
+      color: #5575a5;
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    h1 {
+      font-size: clamp(32px, 5vw, 48px);
+      line-height: 1.15;
+      margin: 12px 0;
+      letter-spacing: -1px;
+    }
+
+    h2 { margin-top: 42px; }
+
+    .intro {
+      max-width: 700px;
+      color: #596579;
+      font-size: 17px;
+    }
+
+    .panel {
+      background: white;
+      border: 1px solid #e0e5ec;
+      border-radius: 6px;
+      padding: 24px;
+      margin-top: 22px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    .label {
+      color: #647187;
+      font-size: 13px;
+    }
+
+    .value {
+      font-size: 24px;
+      font-weight: bold;
+      margin: 6px 0;
+    }
+
+    .button {
+      display: inline-block;
+      background: #2457a7;
+      padding: 10px 16px;
+      border-radius: 4px;
+      margin: 10px 8px 0 0;
+    }
+
+    .secondary {
+      background: transparent;
+      border: 1px solid #b9c7d9;
+      color: #2457a7;
+    }
+
+    ul { padding-left: 22px; }
+
+    footer {
+      border-top: 1px solid #e0e5ec;
+      padding: 24px;
+      text-align: center;
+      color: #647187;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <strong>Anil Jarupula / Analytics</strong>
+      <a href="https://github.com/aniljarupula2004/commodity-risk-var">
+        View source on GitHub ↗
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <p class="eyebrow">FINANCIAL RISK ANALYSIS · PYTHON</p>
+    <h1>Commodity Price Risk<br>Measurement & Backtesting</h1>
+
+    <p class="intro">
+      An analytical project exploring commodity price movements,
+      Value at Risk (VaR), Expected Shortfall and the performance
+      of alternative risk estimation methods.
+    </p>
+
+    <a class="button"
+       href="https://github.com/aniljarupula2004/commodity-risk-var">
+      Explore the code
+    </a>
+
+    <a class="button secondary" href="#methodology">
+      View methodology
+    </a>
+
+    <h2>Project overview</h2>
+
+    <div class="grid">
+      <section class="panel">
+        <div class="label">01 / Risk estimation</div>
+        <h3>Value at Risk</h3>
+        <p>Compare historical simulation, parametric and Monte Carlo approaches.</p>
+      </section>
+
+      <section class="panel">
+        <div class="label">02 / Tail risk</div>
+        <h3>Expected Shortfall</h3>
+        <p>Examine the average loss beyond a selected VaR threshold.</p>
+      </section>
+
+      <section class="panel">
+        <div class="label">03 / Model evaluation</div>
+        <h3>Backtesting</h3>
+        <p>Compare observed losses against estimated risk thresholds.</p>
+      </section>
+    </div>
+
+    <section id="methodology" class="panel">
+      <h2 style="margin-top: 0">Methodology</h2>
+      <ul>
+        <li>Inspect commodity price data and calculate returns.</li>
+        <li>Estimate risk using three VaR methods.</li>
+        <li>Calculate Expected Shortfall for tail-loss analysis.</li>
+        <li>Backtest the estimates against observed losses.</li>
+        <li>Evaluate stress scenarios and model limitations.</li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2 style="margin-top: 0">Reproducibility</h2>
+      <p>
+        The analysis is implemented in Python. See the repository
+        for the source code, data files, calculated outputs and
+        instructions for running the analysis.
+      </p>
+      <a class="button"
+         href="https://github.com/aniljarupula2004/commodity-risk-var">
+        Open repository ↗
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    Anil Jarupula · Commodity Risk Analytics ·
+    <a href="https://github.com/aniljarupula2004"
+       style="color: inherit">GitHub profile</a>
+  </footer>
+</body>
+</html>
