@@ -343,7 +343,47 @@
   </p>
 </section>
 
-<section id="methodology" class="panel">
+
+<section class="panel">
+  <h2 style="margin-top: 0">Backtesting Results</h2>
+
+  <p>
+    The model's one-day risk estimates were tested against
+    subsequent observed losses using a rolling 250-day window.
+  </p>
+
+  <div class="grid">
+    <div>
+      <p class="label">95% CONFIDENCE</p>
+      <p class="value">5.69%</p>
+      <p class="label">Observed breach rate · 154 breaches</p>
+      <p class="label">Expected breach rate: 5%</p>
+    </div>
+
+    <div>
+      <p class="label">99% CONFIDENCE</p>
+      <p class="value">1.63%</p>
+      <p class="label">Observed breach rate · 44 breaches</p>
+      <p class="label">Expected breach rate: 1%</p>
+    </div>
+  </div>
+
+  <h3>Interpretation</h3>
+  <p>
+    Both observed breach rates exceeded their expected rates.
+    This suggests the model may underestimate risk during some
+    market conditions. Further statistical testing would be
+    needed to determine whether the difference is significant.
+  </p>
+
+  <p class="label">
+    Reported results: 2,707 observations at 95% confidence.
+    Verify the observation count and evaluation period for each
+    confidence level against the backtesting output.
+  </p>
+</section>
+
+    <section id="methodology" class="panel">
       <h2 style="margin-top: 0">Methodology</h2>
       <ul>
         <li>Inspect commodity price data and calculate returns.</li>
