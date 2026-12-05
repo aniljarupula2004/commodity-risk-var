@@ -58,4 +58,5 @@ What I noticed: At 99% confidence the historical VaR (128.84 lakh) was higher th
 pip install -r requirements.txt
 python commodity_var.py
 ```
-Output tables go to `results/` and charts to `images/`.
+The script generates result tables and chart files. The output
+locations depend on the paths configured in `commodity_var.py`.
