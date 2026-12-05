@@ -298,6 +298,51 @@
   </p>
 </section>
 
+<section class="panel">
+  <h2 style="margin-top: 0">VaR Results</h2>
+
+  <p>
+    Comparison of one-day risk estimates for a hypothetical
+    ₹40 crore metals exposure. Figures are in lakh INR.
+  </p>
+
+  <div style="overflow-x:auto">
+    <table style="width:100%;border-collapse:collapse;text-align:left">
+      <thead>
+        <tr style="background:#f0f4f9">
+          <th style="padding:12px">Confidence</th>
+          <th style="padding:12px">Historical</th>
+          <th style="padding:12px">Parametric</th>
+          <th style="padding:12px">Monte Carlo</th>
+          <th style="padding:12px">Expected Shortfall</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="padding:12px">95%</td>
+          <td style="padding:12px">83.24</td>
+          <td style="padding:12px">87.34</td>
+          <td style="padding:12px">87.17</td>
+          <td style="padding:12px">111.55</td>
+        </tr>
+        <tr>
+          <td style="padding:12px">99%</td>
+          <td style="padding:12px">128.84</td>
+          <td style="padding:12px">123.02</td>
+          <td style="padding:12px">124.08</td>
+          <td style="padding:12px">158.44</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p class="label">
+    Historical project outputs, not live market estimates.
+    Verify these values against the source CSV files before
+    using them in a formal report.
+  </p>
+</section>
+
 <section id="methodology" class="panel">
       <h2 style="margin-top: 0">Methodology</h2>
       <ul>
