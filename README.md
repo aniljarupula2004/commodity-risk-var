@@ -25,9 +25,6 @@ The exposure is hypothetical: Rs 25 crore of copper and Rs 15 crore of aluminium
 6. Stress tests: copper +20%, rupee -8%, both together, and the worst days in the data.
 
 ## Results
-
-## Results
-
 1-day VaR and Expected Shortfall, in lakh INR, for a Rs 40 crore exposure:
 
 | Confidence | Historical VaR | Parametric VaR | Monte Carlo VaR | Expected Shortfall |
