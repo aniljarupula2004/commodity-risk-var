@@ -255,6 +255,49 @@
   </p>
 </section>
 
+<section class="panel">
+  <h2 style="margin-top: 0">Risk Model Comparison</h2>
+  <p>
+    The analysis compares three approaches to estimating potential
+    losses. Review the calculated outputs in the repository before
+    drawing conclusions about which method performs best.
+  </p>
+
+  <div style="overflow-x: auto">
+    <table style="width:100%;border-collapse:collapse;text-align:left">
+      <thead>
+        <tr style="background:#f0f4f9">
+          <th style="padding:12px;border-bottom:1px solid #dfe5ed">Method</th>
+          <th style="padding:12px;border-bottom:1px solid #dfe5ed">Approach</th>
+          <th style="padding:12px;border-bottom:1px solid #dfe5ed">Key consideration</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="padding:12px;border-bottom:1px solid #e5e9ef">Historical Simulation</td>
+          <td style="padding:12px;border-bottom:1px solid #e5e9ef">Historical observed returns</td>
+          <td style="padding:12px;border-bottom:1px solid #e5e9ef">Depends on the selected sample</td>
+        </tr>
+        <tr>
+          <td style="padding:12px;border-bottom:1px solid #e5e9ef">Parametric VaR</td>
+          <td style="padding:12px;border-bottom:1px solid #e5e9ef">Assumed return distribution</td>
+          <td style="padding:12px;border-bottom:1px solid #e5e9ef">Sensitive to distribution assumptions</td>
+        </tr>
+        <tr>
+          <td style="padding:12px">Monte Carlo VaR</td>
+          <td style="padding:12px">Simulated return scenarios</td>
+          <td style="padding:12px">Depends on model assumptions and simulation quality</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p class="label">
+    These are methodological comparisons, not measured performance
+    rankings. See the project outputs for numerical results.
+  </p>
+</section>
+
 <section id="methodology" class="panel">
       <h2 style="margin-top: 0">Methodology</h2>
       <ul>
